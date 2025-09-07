@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+  <meta charset="UTF-8">
+  <title>Onam Poster - Mahabali</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #000;
+    }
+
+    .poster {
+      position: relative;
+      width: 800px;
+      height: 1000px;
+      background: radial-gradient(circle at center, #ffcc33, #ff6600, #cc3300);
+      overflow: hidden;
+      box-shadow: 0 0 40px rgba(0,0,0,0.6);
+      border: 8px solid #fff3;
+    }
+
+    /* Rotating glow rays */
+    .poster::before {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: repeating-conic-gradient(#ffcc33 0deg 10deg, transparent 10deg 20deg);
+      animation: rotate 20s linear infinite;
+      opacity: 0.2;
+    }
+
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    /* Malayalam title text */
+    .malayalam-text {
+      top: 10px;
+      text-align: center;
+      transform: translateX(0.5);
+      font-family: 'Noto Sans Malayalam', sans-serif;
+      font-size: 70px;
+      font-weight: 900;
+
+      
+      
+    }
+
+    /* Mahabali image */
+    .mahabali img {
+      position: absolute;
+      bottom: 150px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 300px; /* adjust size */
+      height: auto;
+      z-index: 3;
+    }
+
+    /* Quote under image */
+    .quote {
+      position: absolute;
+      bottom: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-family: 'Noto Sans Malayalam', sans-serif;
+      font-size: 32px;
+      font-weight: 600;
+      color: #fff;
+      text-align: center;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+      z-index: 4;
+      width: 90%;
+    }
+  </style>
+</head>
+<body>
+  <div class="poster">
+    <div class="malayalam-text">കലക്കിക്കോണം</div>
+
+    <div class="mahabali">
+      <img src="mahabali.png" alt="Mahabali">
+    </div>
+
+    <div class="quote">“സ്നേഹത്തിൻ്റെ സഹോദര്യത്തിൻ്റെയും ഓണാശംസകൾ നേരുന്നു.”</div>
+  </div>
+</body>
+</html>
